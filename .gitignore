@@ -1,0 +1,28 @@
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+
+# Model files
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.h5
+
+# Data files
+data/raw/
+data/processed/
