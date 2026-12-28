@@ -1,0 +1,14 @@
+{
+    "model_name": "Gradient Boosting Classifier",
+    "threshold": 0.3,
+    "feature_columns": [
+        "amount_inr",
+        "hour_of_day",
+        "month",
+        "day",
+        "day_of_week_num",
+        "is_weekend"
+    ],
+    "fraud_label": 1,
+    "legitimate_label": 0
+}
